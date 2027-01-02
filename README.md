@@ -15,7 +15,7 @@ SHA Extensions give a performance boost of close to 4x over native standard libr
 
 ## Dark Gravity Factory & Sovereign Support
 
-This repository is actively maintained under **@lgcorzo** as part of the **Sovereign MinIO & Dark Gravity Ecosystem**—a suite of 38 interconnected, high-performance repositories providing enterprise-grade object storage, SIMD-accelerated computing, and cryptographic infrastructure.
+This repository is actively maintained under **@lgcorzo** as part of the **Sovereign MinIO & Dark Gravity Ecosystem**—a maintained sovereign storage and Dark Gravity repository ecosystem providing enterprise-grade object storage, SIMD-accelerated computing, and cryptographic infrastructure.
 
 ### Rationale & Strategic Importance
 
@@ -47,48 +47,16 @@ This repository is actively maintained under **@lgcorzo** as part of the **Sover
 
 ---
 
-## Sovereign Ecosystem (38 Repositories)
+<!--DG:ECOSYSTEM-POINTER-->
+## Dark Gravity & Sovereign Storage Ecosystem
 
-| Category | Repository | Description |
-| :--- | :--- | :--- |
-| **Core Storage Platform** | [`lgcorzo/minio`](https://github.com/lgcorzo/minio) | High-performance, S3-compatible enterprise object storage |
-| | [`lgcorzo/mc`](https://github.com/lgcorzo/mc) | MinIO Client for object storage administration |
-| | [`lgcorzo/operator`](https://github.com/lgcorzo/operator) | Kubernetes Operator for MinIO clusters |
-| | [`lgcorzo/directpv`](https://github.com/lgcorzo/directpv) | CSI driver for direct attached storage |
-| | [`lgcorzo/console`](https://github.com/lgcorzo/console) | Graphical management UI for MinIO |
-| **Cryptography & Security** | [`lgcorzo/kes`](https://github.com/lgcorzo/kes) | Key Enterprise Server for KMS integration |
-| | [`lgcorzo/kms-go`](https://github.com/lgcorzo/kms-go) | Go client for Key Management Service |
-| | [`lgcorzo/pkg`](https://github.com/lgcorzo/pkg) | Core security, memory, and utility algorithms |
-| | [`lgcorzo/s3-select`](https://github.com/lgcorzo/s3-select) | S3 Select implementation for accelerated queries |
-| **Hardware & SIMD Acceleration** | [`lgcorzo/sha256-simd`](https://github.com/lgcorzo/sha256-simd) | SIMD-accelerated SHA256 (AVX-512, ARM64 Crypto) |
-| | [`lgcorzo/simdjson-go`](https://github.com/lgcorzo/simdjson-go) | SIMD-accelerated JSON parsing |
-| | [`lgcorzo/blake2b-simd`](https://github.com/lgcorzo/blake2b-simd) | SIMD-accelerated BLAKE2b hashing |
-| | [`lgcorzo/siphash`](https://github.com/lgcorzo/siphash) | Fast streaming hashing algorithms |
-| **SDKs & Client Libraries** | [`lgcorzo/minio-go/v7`](https://github.com/lgcorzo/minio-go) | Official Go SDK for MinIO |
-| | [`lgcorzo/madmin-go/v3`](https://github.com/lgcorzo/madmin-go) | Official Go management API for MinIO |
-| | [`lgcorzo/minio-dotnet`](https://github.com/lgcorzo/minio-dotnet) | .NET SDK for MinIO |
-| | [`lgcorzo/minio-java`](https://github.com/lgcorzo/minio-java) | Java SDK for MinIO |
-| | [`lgcorzo/minio-js`](https://github.com/lgcorzo/minio-js) | JavaScript / Node.js SDK for MinIO |
-| | [`lgcorzo/minio-python`](https://github.com/lgcorzo/minio-python) | Python SDK for MinIO |
-| | [`lgcorzo/minio-go/v6`](https://github.com/lgcorzo/minio-go) | Legacy v6 Go SDK for MinIO |
-| | [`lgcorzo/madmin-go/v2`](https://github.com/lgcorzo/madmin-go) | Legacy v2 Go Management SDK |
-| | [`lgcorzo/madmin-go`](https://github.com/lgcorzo/madmin-go) | Legacy v1 Go Management SDK |
-| **High-Performance IO & Utilities** | [`lgcorzo/dsync`](https://github.com/lgcorzo/dsync) | Distributed sync engine |
-| | [`lgcorzo/filepath`](https://github.com/lgcorzo/filepath) | Optimized path manipulation utilities |
-| | [`lgcorzo/pkg/v2`](https://github.com/lgcorzo/pkg) | Modern utility primitives v2 |
-| | [`lgcorzo/mux`](https://github.com/lgcorzo/mux) | High-performance HTTP routing |
-| | [`lgcorzo/cli`](https://github.com/lgcorzo/cli) | CLI helpers for ecosystem tools |
-| | [`lgcorzo/color`](https://github.com/lgcorzo/color) | Terminal coloring and formatting |
-| | [`lgcorzo/wildcard`](https://github.com/lgcorzo/wildcard) | Fast pattern matching |
-| | [`lgcorzo/lsync`](https://github.com/lgcorzo/lsync) | Local synchronization primitives |
-| | [`lgcorzo/zip`](https://github.com/lgcorzo/zip) | SIMD-optimized zip archiver |
-| | [`lgcorzo/csv`](https://github.com/lgcorzo/csv) | Streaming CSV processing |
-| | [`lgcorzo/dnscache`](https://github.com/lgcorzo/dnscache) | DNS caching utilities |
-| | [`lgcorzo/xnet`](https://github.com/lgcorzo/xnet) | Extended networking primitives |
-| | [`lgcorzo/net`](https://github.com/lgcorzo/net) | High-throughput networking stack |
-| | [`lgcorzo/crypto`](https://github.com/lgcorzo/crypto) | Cryptographic helpers and wrappers |
-| | [`lgcorzo/targz`](https://github.com/lgcorzo/targz) | Streaming tar.gz processing |
-| | [`lgcorzo/par2`](https://github.com/lgcorzo/par2) | Erasure coding and parity utilities |
+This repository is an actively maintained component of the **@lgcorzo Sovereign Storage & Dark Gravity Portfolio** (`63` public repositories: `61` active + `2` archived; `22` non-fork + `41` forks, with `lgcorzo/kes` archived `FROZEN_READONLY`).
+
+Rather than duplicating the full multi-repository catalog inside each fork, the canonical, CI-verified repository map and fork governance policy are maintained in one place:
+- **Canonical Repository Map**: <https://lgcorzo.github.io/REPOSITORIES.md>
+- **Fork Governance & Policy**: <https://lgcorzo.github.io/fork-policy.html>
+- **Unified Ecosystem Portal**: <https://lgcorzo.github.io/start-here/>
+<!--/DG:ECOSYSTEM-POINTER-->
 
 ---
 
